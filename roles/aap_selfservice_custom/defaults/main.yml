@@ -740,8 +740,9 @@ portal_lab_collections:
 # -------------------------------------------------------------------
 # configure_hub_remotes.yml PATCHes pulp remotes + kicks repository sync.
 aap_selfservice_custom_configure_hub_remotes: true
-# Seconds to poll each sync task (allow-listed remotes; still wait for completion)
-aap_selfservice_custom_hub_sync_timeout: 1800
+# Seconds to poll each sync task (allow-listed remotes; still wait for completion).
+# 3600: multi-user labs sync community per AAP instance; 2nd instance often needs >30m.
+aap_selfservice_custom_hub_sync_timeout: 3600
 aap_selfservice_custom_hub_sync_delay: 30
 
 portal_hub_rh_certified_collections:
